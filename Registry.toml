@@ -3,3 +3,4 @@ uuid = "2a5e1f03-5059-4398-a72c-16503f015eaa"
 repo = "https://github.com/robertoroson/JRunGTAPRegistry.git"
 
 [packages]
+9f0a99b9-6531-4a49-bc61-c9ae1bb9c286 = { name = "JRunGTAP", path = "J/JRunGTAP" }
