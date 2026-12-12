@@ -1,0 +1,5 @@
+name = "JRunGTAPRegistry"
+uuid = "2a5e1f03-5059-4398-a72c-16503f015eaa"
+repo = "https://github.com/robertoroson/JRunGTAPRegistry.git"
+
+[packages]
